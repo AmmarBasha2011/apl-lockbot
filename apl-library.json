@@ -1,20 +1,20 @@
 {
-  "name": "lockbot",
-  "package": "lockbot",
-  "version": "1.0.0",
-  "title": "مكتبة lockbot — مكتبة lockbot للغة APL للغة APL",
-  "description": "مكتبة lockbot للغة APL. كلمات عربية للغة APL تلف حزمة lockbot.",
-  "entry": "lockbot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lockbot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lockbot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lockbot"
+ "name": "lockbot",
+ "package": "lockbot",
+ "version": "1.0.0",
+ "title": "مكتبة lockbot للغة APL",
+ "description": "مكتبة lockbot للغة APL. كلمات عربية للغة APL تلف حزمة lockbot.",
+ "entry": "lockbot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lockbot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lockbot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lockbot"
 }
