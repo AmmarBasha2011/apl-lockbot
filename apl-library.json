@@ -3,7 +3,7 @@
  "package": "lockbot",
  "version": "1.0.0",
  "title": "مكتبة lockbot للغة APL",
- "description": "مكتبة lockbot للغة APL. كلمات عربية للغة APL تلف حزمة lockbot.",
+ "description": "إدارة حجز موارد العنقود في Feishu بأسماء عربية: نطاقات التفويض ومعالجتها.",
  "entry": "lockbot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
